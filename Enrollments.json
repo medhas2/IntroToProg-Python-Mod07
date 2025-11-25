@@ -1,0 +1,27 @@
+[
+  {
+    "FirstName": "Vic",
+    "LastName": "Vu",
+    "CourseName": "Python 100"
+  },
+  {
+    "FirstName": "Sue",
+    "LastName": "Jones",
+    "CourseName": "Python 100"
+  },
+  {
+    "FirstName": "Medha",
+    "LastName": "Sinha",
+    "CourseName": "Python 100"
+  },
+  {
+    "FirstName": "Bob",
+    "LastName": "Baker",
+    "CourseName": "Python 100"
+  },
+  {
+    "FirstName": "New",
+    "LastName": "Student",
+    "CourseName": "Python 100"
+  }
+]
